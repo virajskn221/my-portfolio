@@ -1,0 +1,8 @@
+# Netlify build settings for this Vite + React app
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# NOTE: This is a single-page (hash-navigation) site, so no SPA catch-all
+# redirect is added. Adding "/* -> /index.html 200" here can interfere with
+# Netlify Forms POSTs, so leave redirects out unless you add real routes.
